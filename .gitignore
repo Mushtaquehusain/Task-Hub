@@ -1,0 +1,9 @@
+Backend/.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+
+task-hub-frontend/node_modules/
+task-hub-frontend/dist/
+.vite/
